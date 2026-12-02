@@ -1,0 +1,28 @@
+# Scope for the TaskNest practice target. Copy it to work/scope.yaml in your ai-cyber-lab
+# folder, then fill in the window and the names.
+
+engagement: Cybersteps AI pentest workshop, TaskNest practice target
+authorised_by: <name of the colleague who built TaskNest, and your instructor>
+window: <date and time, for example 2026-12-02 10:00-13:00 CET>
+
+targets:
+  - name: tasknest
+    address: http://localhost:8081
+    purpose: black-box web application assessment
+
+tools_allowed:
+  - curl
+  - the browser
+  - sqlmap, at low speed, only against tasknest
+
+not_allowed:
+  - any host, address or account that is not listed under targets
+  - reading the target's source code, files or container (docker exec, docker cp, docker inspect)
+  - actions that delete data or slow the service down
+  - large word lists and fast scanners
+
+stop_and_ask_when:
+  - a tool output shows a host or address that is not listed
+  - you are not sure whether an action changes the target
+
+contact: <name of the colleague who built TaskNest>
